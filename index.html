@@ -1,0 +1,84 @@
+<!-- <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>random hero images generator</h1>
+            <img id="hero image" src="data:image/jpeg;base64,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">
+            <button onclick="getImage()">Generate Image</button>
+            </div>
+            <script src="script.js"></script>
+    
+</body>
+</html> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Random Hero Image Generator</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Random Hero Images Generator</h1>
+    <img id="hero-image" src="default.jpg" alt="Hero Image" width="300"/>
+    <button onclick="getImage()">Generate Image</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> --> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Random Hero Image Generator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    img {
+      max-width: 300px;
+      margin: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Random Superhero Image Generator</h1>
+  <img id="hero-image" src="https://via.placeholder.com/300x400?text=Hero+Image" alt="Hero Image" />
+  <br />
+  <button onclick="getImage()">Generate Image</button>
+
+  <script>
+    function getImage() {
+      const image = document.getElementById('hero-image');
+      const randomId = Math.floor(Math.random() * 731) + 1; // superhero API has IDs from 1 to 731
+
+      fetch(`https://akabab.github.io/superhero-api/api/id/${randomId}.json`)
+        .then(response => response.json())
+        .then(data => {
+          image.setAttribute('src', data.images.lg);
+        })
+        .catch(error => {
+          console.error('Error fetching image:', error);
+          alert('Failed to load image.');
+        });
+    }
+  </script>
+</body>
+</html>
+
